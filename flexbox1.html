@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox 1</title>
+</head>
+<style>
+    #nav{
+        border:2px  solid black;
+        width:200px;
+        height:900px;
+        background-color: beige; 
+    }
+    #header,#footer{
+        border:2px  solid black;
+        width:900px;
+        height:200px;
+        background-color: rgb(143, 224, 133)
+    }
+    #article{
+        border:2px  solid black;
+        width:900px;
+        height:200px;
+        background-color:aliceblue;
+    }
+    #container{
+        display:flex;
+         /* justify-content: center; 
+        align-content: center; */
+        /* float: left; */
+        
+    }
+    #container1{
+        display: block;
+    }
+  </style>
+<body>
+   
+     <div id="container">
+    <div id="nav">
+      <h3>Nav</h3>
+    </div>
+
+   <div id="container1">
+    <div id="header">
+        <h3>Header</h3>
+    </div>
+
+    <div id="article">
+        <h3>Article</h3>
+    </div>
+
+    <div id="footer">
+        <h3>Footer</h3>
+    </div>
+    </div>
+</div>
+</body>
+</html>

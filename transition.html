@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transition</title>
+</head>
+<style>
+    #box1{
+        width:200px;
+        height:200px;
+        /* background-color: red; */
+        /* background-image: url(avinash\ pic2.jpg); */
+        
+        
+        transition: width  2s ease-out, height 4s ,float 6s, border-radius 4s,margin-left 5s;   
+    }
+    #box1:hover{
+        /* width:500px;
+        height:500px; */
+        border-radius: 100%;
+         margin-left: 400px;
+        /* margin-bottom:500px; */
+
+    }
+    #box2{
+         width:200px;
+        height:200px;
+       
+    }
+    #box2:hover{
+        transform:scaleX(-5);
+    }
+
+</style>
+
+<body>
+    <div id="box1">
+        <img src="avinash pic.jpg" width=120px height=120px alt="my image">
+    <div id="box2">
+    <img src="avinash pic.jpg"  width=120px height=120px alt="my image">
+    </div>
+
+    </div>
+</body>
+</html>

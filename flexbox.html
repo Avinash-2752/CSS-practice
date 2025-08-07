@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexbox</title>
+</head>
+<style>
+    #container{
+        display:flex;
+        /* justify-content:;  */
+
+    }
+    #container1,#container2,#container3{
+        width:250px;
+        height:250px;
+        background-color: lightcoral;
+        border:2px solid black;
+        border-radius: 2px;
+        color:black;
+        font-size: larger;
+        margin-bottom: 20px;
+        margin-right:20px;
+        border-radius: 20px;
+        flex-wrap: wrap;
+    }
+    #seccontainer{
+        display: flex;
+        margin-bottom: 20px;
+        /* margin-top: 300px;
+        float: left; */
+    }
+    #container4,#container5,#container6{
+        width:230px;
+        height:40px;
+        background-color: lightcoral;
+        border:2px solid black;
+        border-radius: 2px;
+        color:black;
+        font-size: larger;
+         margin-right:10px;
+          border-radius: 10px
+        
+    }
+    
+
+    #thirdcontainer{
+        display:flex;
+        /* justify-content:space-between;         */
+    }
+    #container7,#container8,#container9{
+        width:230px;
+        height:40px;
+        background-color: lightcoral;
+        border:2px solid black;
+        border-radius: 2px;
+        color:black;
+        font-size: larger;
+         margin-right:10px;
+          border-radius: 10px
+    }
+    .box0{
+       
+        display:flex;
+    }
+    .box1,.box2,.box3{
+        width:120px;
+        height:15px;
+        color:black;
+        border: 2px solid black;
+        background-color: lightpink;
+        margin-left:1px;
+    }
+
+    .box00{
+       
+        display:flex;
+    }
+    .box4,.box5,.box6{
+        width:120px;
+        height:15px;
+        color:black;
+        border: 2px solid black;
+        background-color: lightpink;
+        margin-left:1px;
+    }
+    .box4{
+        flex-grow: 3;
+    }
+    .box5{
+        flex-shrink: 2;
+    }
+
+    
+</style>
+<body>
+    <div id="container">
+        <div id="container1">
+            <p><b>1</b></p>
+        <div class="box0">
+            <p class="box1"><b>1</b></p>
+            <p class="box2"><b>2</b></p>
+            <p class="box3"><b>3</b></p>
+        </div>
+
+        <div class="box00">
+            <p class="box4"><b>1</b></p>
+            <p class="box5"><b>2</b></p>
+            <p class="box6"><b>3</b></p>
+        </div>
+
+        </div>
+
+        <div id="container2">
+            <p><b>2</b></p>
+        </div>
+
+        <div id="container3">
+            <p><b>3</b></p>
+        </div><br><br>
+    </div>
+
+    <div id="seccontainer">
+
+        <div id="container4">
+            <p><b>1</b></p>
+        </div>  
+        <div id="container5">
+            <p><b>2</b></p>
+        </div>  
+        <div id="container6">
+            <p><b>3</b></p>
+        </div>
+     </div>
+
+    <div id="thirdcontainer">
+
+        <div id="container7">
+            <p>1</p>
+        </div>  
+        <div id="container8">
+            <p>2</p>
+        </div>  
+        <div id="container9">
+            <p>3</p>
+        </div>
+    </div>   
+</body>
+</html>
